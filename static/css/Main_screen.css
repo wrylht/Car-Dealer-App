@@ -1,0 +1,33 @@
+#page_title{
+    text-align: center;
+}
+
+#type_area{
+    width: 40%;
+    float: left;
+}
+
+#result_area{
+    float: left;
+    width: 60%;
+}
+#result_area img{
+    width:50%;
+}
+#description_details{
+    columns: 30;
+    grid-row:10;
+}
+
+.insurance-option {
+  display: block;
+  margin-bottom: 5px;
+}
+#type_area {
+  min-width: 200px; 
+}
+#description_details {
+  width: 400px;  
+  height: 200px;
+  
+}

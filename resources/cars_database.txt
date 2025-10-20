@@ -1,0 +1,54 @@
+type: Ferrari
+color:red
+description: Ferrari vehicles are renowned for their exceptional handling, speed, and exclusivity, with prices typically starting well above $200,000. The brand is closely associated with Formula 1 racing, where it maintains the oldest and most successful team. Each Ferrari combines cutting-edge technology, handcrafted details, and an unmistakable engine sound that creates an emotional driving experience sought after by enthusiasts and collectors worldwide. 
+price:300000
+image:Ferrari_red.jpg
+
+type: Ferrari
+color:white
+description: Ferrari vehicles are renowned for their exceptional handling, speed, and exclusivity, with prices typically starting well above $200,000. The brand is closely associated with Formula 1 racing, where it maintains the oldest and most successful team. Each Ferrari combines cutting-edge technology, handcrafted details, and an unmistakable engine sound that creates an emotional driving experience sought after by enthusiasts and collectors worldwide. 
+price:300000
+image:Ferrari_white.jpg
+
+type: Ferrari
+color:yellow
+description: Ferrari vehicles are renowned for their exceptional handling, speed, and exclusivity, with prices typically starting well above $200,000. The brand is closely associated with Formula 1 racing, where it maintains the oldest and most successful team. Each Ferrari combines cutting-edge technology, handcrafted details, and an unmistakable engine sound that creates an emotional driving experience sought after by enthusiasts and collectors worldwide. 
+price:300000
+image:Ferrari_yellow.jpg
+
+type: Lamborghini
+color:blue
+description:Lamborghini cars are renowned for their theatrical styling, exceptional performance, and visceral driving experience. Models like the Aventador, Huracán, and Urus SUV combine cutting-edge technology with dramatic Italian flair. With prices typically starting above $200,000, Lamborghinis serve as ultimate status symbols and deliver a unique combination of extreme performance and unmistakable presence that turns heads wherever they go.
+price:300000
+image:Lamborghini_blue.jpg
+
+type: Lamborghini
+color:green
+description:Lamborghini cars are renowned for their theatrical styling, exceptional performance, and visceral driving experience. Models like the Aventador, Huracán, and Urus SUV combine cutting-edge technology with dramatic Italian flair. With prices typically starting above $200,000, Lamborghinis serve as ultimate status symbols and deliver a unique combination of extreme performance and unmistakable presence that turns heads wherever they go.
+price:300000
+image:Lamborghini_green.jpg
+
+type: Lamborghini
+color:yellow
+description:Lamborghini cars are renowned for their theatrical styling, exceptional performance, and visceral driving experience. Models like the Aventador, Huracán, and Urus SUV combine cutting-edge technology with dramatic Italian flair. With prices typically starting above $200,000, Lamborghinis serve as ultimate status symbols and deliver a unique combination of extreme performance and unmistakable presence that turns heads wherever they go.
+price:300000
+image:Lamborghini_yellow.jpg
+
+
+type: Mustang
+color:black
+description:The Ford Mustang is an iconic American muscle car featuring a distinctive long hood design and aggressive styling. Available with multiple engine options from efficient four-cylinders to powerful V8s, Mustangs deliver strong performance at a relatively affordable price point. This rear-wheel drive sports car combines everyday practicality with exciting driving dynamics and a rich heritage spanning over five decades. Known for its recognizable galloping horse emblem and signature exhaust note, the Mustang remains a symbol of accessible American performance and automotive freedom.
+price:36000
+image:Mustang_black.jpg
+
+type: Mustang
+color:silver
+description:The Ford Mustang is an iconic American muscle car featuring a distinctive long hood design and aggressive styling. Available with multiple engine options from efficient four-cylinders to powerful V8s, Mustangs deliver strong performance at a relatively affordable price point. This rear-wheel drive sports car combines everyday practicality with exciting driving dynamics and a rich heritage spanning over five decades. Known for its recognizable galloping horse emblem and signature exhaust note, the Mustang remains a symbol of accessible American performance and automotive freedom.
+price:36000
+image:Mustang_silver.jpg
+
+type: Mustang
+color:white
+description:The Ford Mustang is an iconic American muscle car featuring a distinctive long hood design and aggressive styling. Available with multiple engine options from efficient four-cylinders to powerful V8s, Mustangs deliver strong performance at a relatively affordable price point. This rear-wheel drive sports car combines everyday practicality with exciting driving dynamics and a rich heritage spanning over five decades. Known for its recognizable galloping horse emblem and signature exhaust note, the Mustang remains a symbol of accessible American performance and automotive freedom.
+price:36000
+image:Mustang_white.jpg

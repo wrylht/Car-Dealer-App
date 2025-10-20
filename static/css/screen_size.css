@@ -1,0 +1,2 @@
+    @import url(Main_screen.css) (min-width: 500px);
+    @import url(Smartphone_screen.css) (max-width: 499px);

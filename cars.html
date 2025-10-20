@@ -1,0 +1,57 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="static/css/screen_size.css">
+    <title>Car Dealer App</title>
+    <script type="text/javascript" src="static/js/cars.js"></script>
+
+</head>
+
+<body>
+    <h1 id="page_title">Car Dealer App</h1>
+    <hr>
+    <div id="type_area">
+        <h3>Car Types</h3>
+        <select id="car_type">
+            <option value="Ferrari" selected>Ferrari</option>
+            <option value="Lamborghini">Lamborghini</option>
+            <option value="Mustang">Mustang</option>
+        </select>
+        <br><br>
+
+        <h3>Car Color</h3>
+        <select id="car_color">
+            <option value="red" selected>Red</option>
+            <option value="white">White</option>
+            <option value="yellow">Yellow</option>
+        </select>
+        <br><br>
+
+        <h3>Inssuracnce Plan</h3>
+        <div class="insurance_option">
+            <input type="radio" id="no_insurance" name="insurance" value="no_insurance" />
+            <label for="no_insurance">No Insurance</label>
+        </div>
+        <div class="insurance_option">
+            <input type="radio" id="three_years_insurance" name="insurance" value="three_years_insurance" checked/>
+            <label for="three_years_insurance">Three Years Insurance</label>
+        </div>
+    </div>
+
+    <div id="result_area">
+        <img id="car_image" src="resources/images/Ferrari_red.jpg" alt="">
+        <h3 id="description_title">Description</h3>
+        <br>
+        <textarea name="description_details" id="description_details">
+Car type:Ferrari
+Car Color: red 
+Ferrari vehicles are renowned for their exceptional handling, speed, and exclusivity, with prices typically starting well above $200,000. The brand is closely associated with Formula 1 racing, where it maintains the oldest and most successful team. Each Ferrari combines cutting-edge technology, handcrafted details, and an unmistakable engine sound that creates an emotional driving experience sought after by enthusiasts and collectors worldwide.
+Basic Price: 500000 
+Insurance: 0
+        </textarea>
+    </div>
+</body>
+
+</html>
